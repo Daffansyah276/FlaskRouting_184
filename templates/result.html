@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flask Routing - Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body style="background-color: #efe5e5;">
+    <div class="container">
+        <div class="result">
+            <h1 style="text-align: center;">Halo {{ name }}</h1>
+            <h3 style="text-align: center;">Nama Tersimpan Bosquee</h3>
+        </div>
+        <br>
+        <a style="text-decoration: none; color: #0e0d0d; text-align: center;" href="{{ url_for('index') }}">Kembali</a>
+    </div>
+</body>
+</html>
